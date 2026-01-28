@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chi tiết môn</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <button onclick="history.back()">⬅️ Quay lại</button>
+
+  <h2 id="tenMonTitle"></h2>
+
+  <div class="card">
+    <h3>✏️ Nhập điểm</h3>
+    <input id="chuyenCan" type="number" placeholder="Chuyên cần">
+    <input id="kiemTra" type="number" placeholder="Kiểm tra">
+    <input id="thi" type="number" placeholder="Thi">
+    <button id="btnLuuDiem">Lưu điểm</button>
+  </div>
+
+  <div class="card">
+    <h3>📊 Lịch sử điểm</h3>
+    <ul id="dsDiem"></ul>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
